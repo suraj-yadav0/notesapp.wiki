@@ -1,10 +1,6 @@
 # Note-Keeping App Logbook
 
-# Goals
 
-1. Learn more about app building.
-2. Make a Nice Note keeping App.
-3. Build a Documentation , that will help develop better learning materials for Future developers.
 
 - Day 1
     <aside>
